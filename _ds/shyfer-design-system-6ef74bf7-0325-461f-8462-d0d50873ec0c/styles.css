@@ -1,0 +1,8 @@
+/* SHYFER Design System — global entry point.
+   Consumers link this one file. Import order: fonts, then tokens. */
+@import url('tokens/fonts.css');
+@import url('tokens/fonts-v2.css');
+@import url('tokens/colors.css');
+@import url('tokens/typography.css');
+@import url('tokens/typography-v2.css');
+@import url('tokens/spacing.css');

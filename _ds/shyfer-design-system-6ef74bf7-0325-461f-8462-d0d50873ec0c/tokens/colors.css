@@ -1,0 +1,44 @@
+/* SHYFER — Colour tokens
+   Rule: one colour owns each surface. Saturate it, never mix all at once.
+   Cream = ground · Charcoal = ink · Neon mint = signal & the burst.
+   Berry & lilac are supporting pops. */
+:root{
+  /* ——— Base palette (raw) ——— */
+  --shy-ink:#141517;        /* deepest black-charcoal — footers, richest panels */
+  --shy-charcoal:#1E2023;   /* primary ink & dark panels */
+  --shy-ash:#8E9391;        /* muted grey — technical codes, captions on dark */
+  --shy-cream:#FFFFFF;      /* main ground — pure white */
+  --shy-paper:#EDEDED;      /* secondary ground — tonal blocks, alt sections */
+  --shy-line:#E2E2E2;       /* hairline rules on cream */
+
+  --shy-neon:#5FD3B2;       /* neon mint — signal, the burst, highlights */
+  --shy-mint:#7FB98E;       /* soft sage green — quiet secondary green */
+  --shy-berry:#C8386B;      /* bold pop — eyebrows, one loud surface */
+  --shy-berry-dk:#7D1F40;   /* berry, darkened — serif accents on cream */
+  --shy-lilac:#9A86D0;      /* soft third note */
+  --shy-lilac-dk:#4A3C78;   /* lilac, darkened — text on lilac */
+
+  /* ——— Semantic aliases ——— */
+  --ground:var(--shy-cream);        /* default page background */
+  --ground-alt:var(--shy-paper);    /* alternating section background */
+  --surface-card:#FFFFFF;           /* white outline cards (services) */
+  --surface-dark:var(--shy-charcoal);
+  --surface-deepest:var(--shy-ink);
+
+  --text-strong:var(--shy-charcoal);
+  --text-body:#3D4045;              /* body copy on cream */
+  --text-muted:#5C6167;             /* secondary body */
+  --text-ash:var(--shy-ash);        /* technical / captions */
+  --text-on-dark:var(--shy-cream);
+
+  --signal:var(--shy-neon);         /* the one accent that means "SHYFER" */
+  --accent-loud:var(--shy-berry);   /* eyebrows, loud surface, CTA hover */
+  --accent-soft:var(--shy-lilac);
+
+  --border:rgba(30,32,35,.12);      /* card / divider border on cream */
+  --border-strong:rgba(30,32,35,.16);
+  --border-on-dark:rgba(255,255,255,.16);
+
+  --link:var(--shy-berry);
+  --link-hover:var(--shy-berry-dk);
+}

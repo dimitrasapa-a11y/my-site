@@ -1,0 +1,46 @@
+/* SHYFER — Typography tokens (v02 — editorial)
+   Newsreader (elegant, screen-legible serif) for display & the warm accent
+   line · Space Mono for the technical Swiss layer (codes, labels, captions) ·
+   Space Grotesk for body & UI. Confidence comes from whitespace, never size. */
+:root{
+  --font-display:'Literata','Newsreader',Georgia,'Times New Roman',serif; /* elegant serif — headlines & wordmark */
+  --font-narrow:'JetBrains Mono','Space Mono',ui-monospace,'SFMono-Regular',monospace; /* labels, codes, technical */
+  --font-serif:'Literata','Newsreader',Georgia,serif;                      /* italic editorial accent */
+  --font-body:'Commissioner','Space Grotesk',system-ui,-apple-system,sans-serif; /* body copy & UI */
+
+  /* Weights */
+  --fw-body:400; /* @kind font */
+  --fw-medium:500; /* @kind font */
+  --fw-semibold:600; /* @kind font */
+  --fw-bold:700; /* @kind font */
+  --fw-heavy:800; /* @kind font */
+  --fw-black:900; /* @kind font */
+
+  /* Display scale (uppercase, tight tracking, heavy) */
+  --fs-display-xl:clamp(40px,7.4vw,104px); /* @kind font */
+  --fs-display-lg:clamp(30px,5vw,60px); /* @kind font */
+  --fs-display-md:clamp(27px,3.7vw,44px); /* @kind font */
+  --fs-display-sm:clamp(24px,3.4vw,38px); /* @kind font */
+  --fs-title:22px; /* @kind font */
+
+  --fs-lede:clamp(19px,2.3vw,26px); /* @kind font */
+  --fs-body:15.5px; /* @kind font */
+  --fs-small:13px; /* @kind font */
+  --fs-label:12px; /* @kind font */
+  --fs-code:11px; /* @kind font */
+
+  /* Tracking — the editorial signature */
+  --track-display:-.02em; /* @kind other */    /* elegant serif, near-neutral */
+  --track-tight:-.025em; /* @kind other */
+  --track-label:.16em; /* @kind other */
+  --track-code:.14em; /* @kind other */
+  --track-eyebrow:.24em; /* @kind other */
+
+  /* Line heights */
+  --lh-display:.96; /* @kind other */
+  --lh-heading:1.05; /* @kind other */
+  --lh-body:1.7; /* @kind other */
+
+  /* The wordmark cut — a single clean diagonal section-line at 15° */
+  --cut-angle:15deg; /* @kind other */
+}

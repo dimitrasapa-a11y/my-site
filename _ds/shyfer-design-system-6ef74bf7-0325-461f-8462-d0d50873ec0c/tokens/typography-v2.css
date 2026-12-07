@@ -1,0 +1,49 @@
+/* SHYFER — Typography v2 tokens (exploration).
+   An elegant editorial system: a screen-legible display serif with expressive
+   italics, a modern grotesk for structure, a monospace for the technical
+   "codes" layer. Same palette as v1 — only the letters change. These are
+   ADDITIVE (--font-v2-*, --v2-*); the live components still read the v1
+   --font-* tokens, so nothing regresses.
+
+   Pairing logic:
+     Newsreader   → the elegance. Display, pull-quotes, the editorial wordmark.
+                    Legible where a Didone would break; italics carry the drama.
+     Space Grotesk→ structure. Body, subheads, UI, navigation.
+     Space Mono   → signal. Codes, captions, toplines, timestamps. */
+:root{
+  --font-v2-display:'Literata','Newsreader',Georgia,'Times New Roman',serif; /* @kind font */
+  --font-v2-grotesk:'Commissioner','Space Grotesk',system-ui,-apple-system,sans-serif; /* @kind font */
+  --font-v2-mono:'JetBrains Mono','Space Mono',ui-monospace,'SFMono-Regular',monospace; /* @kind font */
+  --font-v2-body:'Commissioner','Space Grotesk',system-ui,-apple-system,sans-serif; /* @kind font */
+
+  /* Weights */
+  --v2-fw-light:300; /* @kind font */
+  --v2-fw-book:400; /* @kind font */
+  --v2-fw-medium:500; /* @kind font */
+  --v2-fw-bold:700; /* @kind font */
+  --v2-fw-black:900; /* @kind font */
+
+  /* Display scale — the serif wants presence: big sizes, tight leading. */
+  --v2-fs-hero:clamp(64px,12vw,196px); /* @kind font */
+  --v2-fs-display-lg:clamp(44px,7.2vw,108px); /* @kind font */
+  --v2-fs-display-md:clamp(32px,4.6vw,62px); /* @kind font */
+  --v2-fs-display-sm:clamp(26px,3.2vw,42px); /* @kind font */
+  --v2-fs-quote:clamp(24px,3.4vw,46px); /* @kind font */
+  --v2-fs-lede:clamp(20px,2.4vw,30px); /* @kind font */
+  --v2-fs-body:16.5px; /* @kind font */
+  --v2-fs-small:14px; /* @kind font */
+  --v2-fs-mono:12px; /* @kind font */
+  --v2-fs-micro:10.5px; /* @kind font */
+
+  /* Tracking — display runs a touch tight; mono runs wide. */
+  --v2-track-display:-.02em; /* @kind other */
+  --v2-track-italic:0em; /* @kind other */
+  --v2-track-grotesk:-.01em; /* @kind other */
+  --v2-track-mono:.22em; /* @kind other */
+  --v2-track-mono-wide:.32em; /* @kind other */
+
+  /* Leading */
+  --v2-lh-hero:.9; /* @kind other */
+  --v2-lh-display:.98; /* @kind other */
+  --v2-lh-body:1.62; /* @kind other */
+}
