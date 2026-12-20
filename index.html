@@ -56,7 +56,7 @@
 }
 </script>
 <script>if(window.matchMedia('(max-width: 767px)').matches){location.replace('/mobile.html'+location.search+location.hash)}</script>
-<style>/* No images in these slots on the live site: hide their frames */ :is(span,div):has(> image-slot){display:none!important}</style>
+<style>/* No images in these slots on the live site: hide their frames */ :is(span,div):has(> image-slot:not([src])), :is(span,div):has(> image-slot[src=""]){display:none!important}</style>
 <script src="./support.js"></script>
 </head>
 <body>
@@ -244,7 +244,7 @@
     <div style="max-width:1560px;margin:0 auto;padding:150px 40px 130px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:28px">
       <h2 style="font-family:var(--font-display);font-weight:900;font-size:clamp(44px,5.6vw,180px);line-height:.97;letter-spacing:-.045em;text-transform:uppercase;color:var(--text-strong);text-wrap:balance">{{ t.finalTitle1 }}</h2>
       <div style="width:220px;height:130px;border-radius:6px;overflow:hidden;transform:rotate(-2deg);background:var(--shy-ink)">
-        <image-slot id="nm-cta-gif" shape="rect" placeholder="GIF, τηλέφωνο που χτυπάει, 440×260"></image-slot>
+        <image-slot id="nm-cta-gif" src="gifs/cta.gif" shape="rect" placeholder="GIF, τηλέφωνο που χτυπάει, 440×260"></image-slot>
       </div>
       <p style="font-family:var(--font-serif);font-style:italic;font-size:19px;line-height:1.5;color:var(--text-body);max-width:46ch">{{ t.finalBody }}</p>
       <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:6px">
@@ -784,7 +784,7 @@ class Component extends DCLogic {
           return {
             ...n,
             chipId: 'nm-menu-gif-' + i,
-            chipSrc: [][i] || '',
+            chipSrc: ['gifs/rookie.gif', 'gifs/jim.gif', 'gifs/greatjob.gif', 'gifs/mayans.gif', ''][i] || '',
             go: () => this.setState({ menuOpen: false, menuHover: null }),
             enter: () => this.setState({ menuHover: n.label }),
             leave: () => this.setState({ menuHover: null }),
