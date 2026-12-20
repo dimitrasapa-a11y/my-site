@@ -146,7 +146,7 @@
     <div style="margin-top:44px;display:flex;flex-direction:column;align-items:center;text-align:center">
       <sc-for list="{{ t.manifesto }}" as="m" hint-placeholder-count="5">
         <div style="overflow:hidden">
-          <div data-mask="1" style="text-align:center;font-family:var(--font-display);font-weight:800;font-size:clamp(26px,3vw,92px);line-height:1.12;letter-spacing:-.03em;text-transform:uppercase;color:var(--text-strong)">{{ m.a }} <sc-if value="{{ m.hasChip }}" hint-placeholder-val="{{ false }}"><span style="display:inline-block;width:1.9em;height:.74em;border-radius:14px;overflow:hidden;vertical-align:-8%;margin:0 .08em;position:relative"><image-slot id="{{ m.chipId }}" shape="rect" placeholder="{{ m.chipPh }}"></image-slot></span></sc-if> <span style="font-family:var(--font-serif);font-style:italic;font-weight:500;text-transform:none;color:var(--shy-berry)">{{ m.b }}</span></div>
+          <div data-mask="1" style="text-align:center;font-family:var(--font-display);font-weight:800;font-size:clamp(26px,3vw,92px);line-height:1.12;letter-spacing:-.03em;color:var(--text-strong)">{{ m.a }} <sc-if value="{{ m.hasChip }}" hint-placeholder-val="{{ false }}"><span style="display:inline-block;width:1.9em;height:.74em;border-radius:14px;overflow:hidden;vertical-align:-8%;margin:0 .08em;position:relative"><image-slot id="{{ m.chipId }}" shape="rect" placeholder="{{ m.chipPh }}"></image-slot></span></sc-if> <span style="font-family:var(--font-serif);font-style:italic;font-weight:500;text-transform:none;color:var(--shy-berry)">{{ m.b }}</span></div>
         </div>
       </sc-for>
     </div>
@@ -165,7 +165,6 @@
 
   <section id="ypiresies" style="{{ svcSection }}">
     <div style="max-width:1560px;margin:0 auto;padding:100px 40px 110px">
-      <div style="{{ svcHeadStyle }}">{{ t.svcTitle }}</div>
       <div style="{{ svcListStyle }}">
         <sc-for list="{{ t.services }}" as="x" hint-placeholder-count="6">
           <a href="{{ x.href }}" data-svc="{{ x.i }}" data-cursor="{{ x.cursor }}" onMouseEnter="{{ x.enter }}" onMouseLeave="{{ x.leave }}" style="{{ x.row }}">
@@ -189,7 +188,6 @@
       <div style="grid-column:8 / span 5;text-align:right">
         <div style="font-family:var(--font-narrow);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.78)">{{ t.costFromLabel }}</div>
         <div style="font-family:var(--font-display);font-weight:800;font-size:clamp(72px,10vw,300px);line-height:.9;letter-spacing:-.04em;color:var(--shy-neon);margin-top:10px;white-space:nowrap">700€</div>
-        <div style="font-family:var(--font-narrow);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.78);margin-top:14px">{{ t.costUnitNote }}</div>
       </div>
     </div>
   </section>
@@ -234,8 +232,7 @@
         </div>
       </div>
       <div style="position:sticky;top:110px;border-left:1px solid var(--border);padding-left:40px;min-height:200px">
-        <div style="font-family:var(--font-narrow);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--shy-berry)">{{ t.faqAnswerLabel }}</div>
-        <div style="font-family:var(--font-serif);font-style:italic;font-size:19px;line-height:1.5;color:var(--text-strong);margin-top:16px">{{ activeFaq.q }}</div>
+        <div style="font-family:var(--font-serif);font-style:italic;font-size:19px;line-height:1.5;color:var(--text-strong)">{{ activeFaq.q }}</div>
         <p style="font-size:17.5px;line-height:1.7;color:var(--text-body);margin-top:14px;max-width:56ch">{{ activeFaq.a }}</p>
       </div>
     </div>
@@ -260,11 +257,7 @@
       <div style="display:flex;flex-direction:column;gap:38px">
         <p style="{{ hero.sub }}">{{ t.heroSub }}</p>
         <nav style="display:flex;flex-direction:column;gap:11px;font-family:var(--font-narrow);font-size:12.5px;letter-spacing:.18em;text-transform:uppercase">
-          <sc-for list="{{ t.nav }}" as="n" hint-placeholder-count="4">
-            <a href="{{ n.href }}" style="color:var(--text-strong)" style-hover="color:var(--shy-berry)">{{ n.label }}</a>
-          </sc-for>
-        </nav>
-        <nav style="display:flex;flex-direction:column;gap:11px;font-family:var(--font-narrow);font-size:12.5px;letter-spacing:.18em;text-transform:uppercase">
+          <a href="#epikoinonia" data-cursor="{{ t.cursorHello }}" style="color:var(--shy-berry)">{{ t.footTalk }}</a>
           <sc-for list="{{ t.contactMeta }}" as="m" hint-placeholder-count="2">
             <a href="{{ m.href }}" data-cursor="{{ m.cursor }}" style="color:var(--text-muted)" style-hover="color:var(--shy-berry)">{{ m.label }}</a>
           </sc-for>
@@ -273,8 +266,11 @@
       <div style="display:flex;flex-direction:column;align-items:flex-end;text-align:right;gap:30px;font-family:var(--font-narrow);font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;line-height:1.7;color:var(--text-strong)">
         <span style="max-width:44ch">{{ t.footLine1 }}</span>
         <span style="max-width:44ch">{{ t.footLine2 }}</span>
-        <a href="#epikoinonia" data-cursor="{{ t.cursorHello }}" style="color:var(--shy-berry)">{{ t.footTalk }}</a>
-        <a href="mailto:hello@shyfer.studio" data-cursor="{{ t.cursorMail }}" style="color:var(--text-strong)" style-hover="color:var(--shy-berry)">hello@shyfer.studio</a>
+        <nav style="display:flex;flex-direction:column;align-items:flex-end;gap:11px;line-height:normal">
+          <sc-for list="{{ t.nav }}" as="n" hint-placeholder-count="4">
+            <a href="{{ n.href }}" style="color:var(--text-strong)" style-hover="color:var(--shy-berry)">{{ n.label }}</a>
+          </sc-for>
+        </nav>
         <span style="color:var(--text-muted)">{{ t.footerTag }}</span>
       </div>
     </div>
