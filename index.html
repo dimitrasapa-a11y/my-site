@@ -6,6 +6,9 @@
 <title>SHYFER STUDIO — Αρχιτεκτονικό Γραφείο στην Αθήνα | Architecture &amp; Interiors</title>
 <meta name="description" content="Αρχιτεκτονικό γραφείο στην Αθήνα. Αρχιτεκτονική, διαμόρφωση εσωτερικών χώρων και ανακαινίσεις — από τη λευκή σελίδα μέχρι την τελευταία λεπτομέρεια. · Athens architecture & interiors studio.">
 <link rel="canonical" href="https://shyfer.studio/">
+<link rel="alternate" hreflang="el" href="https://shyfer.studio/">
+<link rel="alternate" hreflang="en" href="https://shyfer.studio/en.html">
+<link rel="alternate" hreflang="x-default" href="https://shyfer.studio/">
 <meta name="robots" content="index, follow">
 <meta name="author" content="SHYFER STUDIO">
 <meta name="theme-color" content="#1E2023">
@@ -14,7 +17,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SHYFER STUDIO">
 <meta property="og:title" content="SHYFER STUDIO — Αρχιτεκτονικό Γραφείο στην Αθήνα">
-<meta property="og:description" content="Αρχιτεκτονική, διαμόρφωση εσωτερικών χώρων και ανακαινίσεις στην Αθήνα — από τη λευκή σελίδα μέχρι την τελευταία λεπτομέρεια.">
+<meta property="og:description" content="Αρχιτεκτονικό γραφείο στην Αθήνα. Αρχιτεκτονική, διαμόρφωση εσωτερικών χώρων και ανακαινίσεις — από τη λευκή σελίδα μέχρι την τελευταία λεπτομέρεια. · Athens architecture & interiors studio.">
 <meta property="og:url" content="https://shyfer.studio/">
 <meta property="og:locale" content="el_GR">
 <meta property="og:locale:alternate" content="en_US">
@@ -56,22 +59,22 @@
 }
 </script>
 <script>if(window.matchMedia('(max-width: 767px)').matches){location.replace('/mobile.html'+location.search+location.hash)}</script>
-<style>/* No images in these slots on the live site: hide their frames */ :is(span,div):has(> image-slot:not([src])), :is(span,div):has(> image-slot[src=""]){display:none!important}</style>
-<script src="./support.js"></script>
+<style>/* Slots with no image yet: hide their frames */ :is(span,div):has(> image-slot:not([data-filled])){display:none!important}</style>
+<script src="/support.js"></script>
 </head>
 <body>
 <x-dc>
 <helmet>
-<link rel="stylesheet" href="_ds/shyfer-design-system-6ef74bf7-0325-461f-8462-d0d50873ec0c/tokens/fonts.css">
-<link rel="stylesheet" href="_ds/shyfer-design-system-6ef74bf7-0325-461f-8462-d0d50873ec0c/tokens/fonts-v2.css">
-<link rel="stylesheet" href="_ds/shyfer-design-system-6ef74bf7-0325-461f-8462-d0d50873ec0c/tokens/colors.css">
-<link rel="stylesheet" href="_ds/shyfer-design-system-6ef74bf7-0325-461f-8462-d0d50873ec0c/tokens/typography.css">
-<link rel="stylesheet" href="_ds/shyfer-design-system-6ef74bf7-0325-461f-8462-d0d50873ec0c/tokens/typography-v2.css">
-<link rel="stylesheet" href="_ds/shyfer-design-system-6ef74bf7-0325-461f-8462-d0d50873ec0c/tokens/spacing.css">
-<link rel="stylesheet" href="_ds/shyfer-design-system-6ef74bf7-0325-461f-8462-d0d50873ec0c/styles.css">
-<script src="_ds/shyfer-design-system-6ef74bf7-0325-461f-8462-d0d50873ec0c/_ds_bundle.js"></script>
-<script src="./image-slot.js"></script>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/_ds/shyfer-design-system-6ef74bf7-0325-461f-8462-d0d50873ec0c/tokens/fonts.css">
+<link rel="stylesheet" href="/_ds/shyfer-design-system-6ef74bf7-0325-461f-8462-d0d50873ec0c/tokens/fonts-v2.css">
+<link rel="stylesheet" href="/_ds/shyfer-design-system-6ef74bf7-0325-461f-8462-d0d50873ec0c/tokens/colors.css">
+<link rel="stylesheet" href="/_ds/shyfer-design-system-6ef74bf7-0325-461f-8462-d0d50873ec0c/tokens/typography.css">
+<link rel="stylesheet" href="/_ds/shyfer-design-system-6ef74bf7-0325-461f-8462-d0d50873ec0c/tokens/typography-v2.css">
+<link rel="stylesheet" href="/_ds/shyfer-design-system-6ef74bf7-0325-461f-8462-d0d50873ec0c/tokens/spacing.css">
+<link rel="stylesheet" href="/_ds/shyfer-design-system-6ef74bf7-0325-461f-8462-d0d50873ec0c/styles.css">
+<script src="/_ds/shyfer-design-system-6ef74bf7-0325-461f-8462-d0d50873ec0c/_ds_bundle.js"></script>
+<script src="/image-slot.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&amp;display=swap">
 <style>
   *{margin:0;padding:0;box-sizing:border-box}
   :root{--font-narrow:'JetBrains Mono','Space Mono',ui-monospace,'SFMono-Regular',monospace}
@@ -86,21 +89,19 @@
 </script>
 </helmet>
 
-<div lang="{{ lang }}" style="{{ pg.root }}">
+<div lang="el" style="{{ pg.root }}">
 
   <header style="{{ hdr.bar }}">
     <div style="position:relative;padding:0 40px;height:64px;display:flex;align-items:center;justify-content:space-between;gap:20px">
-      <a href="/" data-cursor="{{ t.homeCursor }}" style="text-transform:uppercase;display:inline-flex"><x-import component-from-global-scope="SHYFERDesignSystem_6ef74b.Wordmark" tone="{{ hdr.wordmarkTone }}" size="22px" hint-size="112px,26px"></x-import></a>
+      <a href="/" data-cursor="Αρχικη" style="text-transform:uppercase;display:inline-flex"><x-import component-from-global-scope="SHYFERDesignSystem_6ef74b.Wordmark" tone="{{ hdr.wordmarkTone }}" size="22px" hint-size="112px,26px"></x-import></a>
       <button onClick="{{ toggleTheme }}" data-cursor="{{ t.cursorTheme }}" style="{{ hdr.themeBtn }}" style-hover="color:var(--shy-berry)">{{ themeLabel }}</button>
-      <span style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:10px;padding:10px 20px;border-radius:999px;background:var(--shy-neon);font-family:var(--font-narrow);font-weight:700;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;color:var(--shy-charcoal)"><span aria-hidden="true" style="font-size:15px;line-height:1">✳</span>{{ t.soon }}</span>
-      <div style="display:flex;align-items:center;gap:28px">
-        <nav aria-label="Language" style="display:flex;align-items:center;gap:6px">
+      <nav aria-label="Γλώσσα" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:14px;font-family:var(--font-narrow);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap">
           <sc-for list="{{ langs }}" as="l" hint-placeholder-count="3">
-            <button type="button" onClick="{{ l.pick }}" data-cursor="{{ l.cursor }}" style="{{ l.stripStyle }}" style-hover="color:var(--shy-berry)">{{ l.code }}</button>
+            <a href="{{ l.href }}" hreflang="{{ l.lang }}" data-cursor="{{ l.cursor }}" style="{{ l.stripStyle }}" style-hover="color:var(--shy-berry)">{{ l.code }}</a>
           </sc-for>
         </nav>
-        <a href="#epikoinonia" data-cursor="{{ t.cursorTalk }}" style="{{ hdr.talkBtn }}" style-hover="background:var(--shy-neon);color:var(--shy-charcoal)">{{ t.talk }}</a>
-      </div>
+      <button onClick="{{ toggleMenu }}" data-cursor="{{ menuCursor }}" style="{{ hdr.menuBtn }}" style-hover="color:var(--shy-berry)">{{ menuLabel }}</button>
+      <a href="#epikoinonia" data-cursor="{{ t.cursorTalk }}" style="{{ hdr.talkBtn }}" style-hover="background:var(--shy-neon);color:var(--shy-charcoal)">{{ t.talk }}</a>
     </div>
   </header>
 
@@ -127,7 +128,7 @@
       <span>{{ t.menuTagline }}</span>
       <nav aria-label="Γλώσσα" style="display:flex;align-items:baseline;gap:26px">
         <sc-for list="{{ langs }}" as="l" hint-placeholder-count="3">
-          <button type="button" onClick="{{ l.pick }}" data-cursor="{{ l.cursor }}" style="{{ l.menuStyle }}" style-hover="color:var(--shy-berry)">{{ l.cursor }}</button>
+          <a href="{{ l.href }}" hreflang="{{ l.lang }}" data-cursor="{{ l.cursor }}" style="{{ l.menuStyle }}" style-hover="color:var(--shy-berry)">{{ l.cursor }}</a>
         </sc-for>
       </nav>
       <span style="text-align:right;white-space:nowrap">{{ menuClock }}</span>
@@ -140,33 +141,48 @@
         <h1 style="{{ hero.h1 }}"><span style="display:block">{{ t.h1line1 }}</span><span style="display:block">{{ t.h1line2 }}</span><span style="{{ hero.h1i }}">{{ t.h1line3 }}</span></h1>
       </div>
     </div>
+    <div style="max-width:1560px;margin:0 auto;padding:40px 40px 100px;display:flex;flex-direction:column;gap:36px">
+      <div style="position:relative;height:56vh;border-radius:var(--r-md);overflow:hidden;background:var(--shy-ink)">
+        <video data-hero="1" src="/assets/hero-larisa.mp4" poster="/assets/hero-larisa.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata" aria-label="Διπλοκατοικία στη Λάρισα, μελέτη της Shyfer Studio" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></video>
+      </div>
+    </div>
   </section>
 
-  <section style="max-width:1560px;margin:0 auto;padding:110px 40px 190px">
-    <div style="margin-top:44px;display:flex;flex-direction:column;align-items:center;text-align:center">
-      <sc-for list="{{ t.manifesto }}" as="m" hint-placeholder-count="5">
-        <div style="overflow:hidden">
-          <div data-mask="1" style="text-align:center;font-family:var(--font-display);font-weight:800;font-size:clamp(26px,3vw,92px);line-height:1.12;letter-spacing:-.03em;color:var(--text-strong)">{{ m.a }} <sc-if value="{{ m.hasChip }}" hint-placeholder-val="{{ false }}"><span style="display:inline-block;width:1.9em;height:.74em;border-radius:14px;overflow:hidden;vertical-align:-8%;margin:0 .08em;position:relative"><image-slot id="{{ m.chipId }}" shape="rect" placeholder="{{ m.chipPh }}"></image-slot></span></sc-if> <span style="font-family:var(--font-serif);font-style:italic;font-weight:500;text-transform:none;color:var(--shy-berry)">{{ m.b }}</span></div>
-        </div>
+  <section id="erga" style="max-width:1560px;margin:0 auto;padding:0 40px 140px">
+    <div style="display:flex;flex-direction:column;padding-top:60px">
+      <h2 style="font-family:var(--font-narrow);font-weight:400;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--text-strong)">{{ t.workTitle }}</h2>
+      <a href="/erga/" data-cursor="{{ t.workCtaCursor }}" style="align-self:center;margin:90px 0 100px;font-family:var(--font-display);font-weight:800;font-size:clamp(34px,3.6vw,72px);line-height:1;letter-spacing:-.04em;text-transform:uppercase;color:var(--text-strong);transition:color .6s cubic-bezier(.16,1,.3,1)" style-hover="color:var(--shy-berry)">Portfolio</a>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:22px">
+      <sc-for list="{{ t.projects }}" as="p" hint-placeholder-count="4">
+        <a href="/erga/" onMouseEnter="{{ p.enter }}" onMouseLeave="{{ p.leave }}" style="{{ p.wrap }}">
+          <div style="{{ p.frameA }}"><image-slot id="{{ p.slot }}" shape="rect" placeholder="{{ p.ph }}"></image-slot></div>
+          <div style="{{ p.frameB }}"><image-slot id="{{ p.slotB }}" shape="rect" placeholder="{{ p.phB }}"></image-slot></div>
+          <span style="{{ p.rest }}">{{ p.tag }}</span>
+          <div style="{{ p.panel }}">
+            <span style="{{ p.metaS }}">{{ p.meta }}</span>
+            <span style="{{ p.nameS }}">{{ p.name }}</span>
+            <span style="{{ p.ctaS }}">{{ p.cta }}</span>
+          </div>
+        </a>
       </sc-for>
     </div>
   </section>
 
   <section id="diafora" style="max-width:1560px;margin:0 auto;padding:0 40px 190px">
-    <div style="border-top:1px solid var(--text-strong);padding-top:70px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:40px;align-items:start">
+    <div style="padding-top:70px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:40px;align-items:start">
       <h2 style="grid-column:1 / span 5;font-family:var(--font-display);font-weight:800;font-size:clamp(28px,2.4vw,44px);line-height:1.1;letter-spacing:-.02em;text-wrap:balance;color:var(--text-strong)"><span style="display:block">{{ t.diffTitle1 }}</span><span style="display:block;margin-top:.35em">{{ t.diffTitle2 }}</span></h2>
       <div style="grid-column:7 / span 6">
         <p style="font-size:17.5px;line-height:1.7;color:var(--text-body)">{{ t.diffBody1 }}</p>
         <p style="font-size:17.5px;line-height:1.7;color:var(--text-body);margin-top:22px">{{ t.diffBody2 }}</p>
-        <div style="margin-top:40px"><a href="#methodos" data-cursor="{{ t.methodCursor }}" style="display:inline-flex;align-items:center;padding:16px 26px;border-radius:var(--r-sm);border:1px solid var(--text-strong);font-family:var(--font-narrow);font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;color:var(--text-strong);transition:background .3s ease,color .3s ease,border-color .3s ease" style-hover="background:var(--shy-berry);border-color:var(--shy-berry);color:var(--on-accent)">{{ t.diffCta }}</a></div>
+        <div style="margin-top:40px"><a href="/methodologia/" data-cursor="{{ t.methodCursor }}" style="display:inline-flex;align-items:center;padding:16px 26px;border-radius:var(--r-sm);border:1px solid var(--text-strong);font-family:var(--font-narrow);font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;color:var(--text-strong);transition:background .3s ease,color .3s ease,border-color .3s ease" style-hover="background:var(--shy-berry);border-color:var(--shy-berry);color:var(--on-accent)">{{ t.diffCta }}</a></div>
       </div>
     </div>
   </section>
 
   <section id="ypiresies" style="{{ svcSection }}">
     <div style="max-width:1560px;margin:0 auto;padding:100px 40px 110px">
-      <h2 style="font-family:var(--font-display);font-weight:800;font-size:clamp(28px,2.4vw,44px);line-height:1.1;letter-spacing:-.02em;text-wrap:balance;color:var(--text-strong)">{{ t.svcHeading }}</h2>
-      <div style="margin-top:64px"></div>
+      <div style="{{ svcHeadStyle }}">{{ t.svcTitle }}</div>
       <div style="{{ svcListStyle }}">
         <sc-for list="{{ t.services }}" as="x" hint-placeholder-count="6">
           <a href="{{ x.href }}" data-svc="{{ x.i }}" data-cursor="{{ x.cursor }}" onMouseEnter="{{ x.enter }}" onMouseLeave="{{ x.leave }}" style="{{ x.row }}">
@@ -175,46 +191,60 @@
           </a>
         </sc-for>
       </div>
-      
+      <div style="display:flex;justify-content:center;margin-top:64px">
+        <a href="/anakainisi-spitiou/" data-cursor="{{ t.svcAllCursor }}" style="{{ svcAllStyle }}" style-hover="color:var(--shy-berry)">{{ t.svcAll }} →</a>
+      </div>
     </div>
-    
+    <div data-svc-preview="1" style="{{ svcPv.wrap }}">
+      <sc-for list="{{ t.services }}" as="x" hint-placeholder-count="6">
+        <div style="{{ x.pv }}"><image-slot id="{{ x.pvSlot }}" shape="rect" placeholder="{{ x.pvPh }}"></image-slot></div>
+      </sc-for>
+    </div>
   </section>
 
-  <section id="kostos" style="background:var(--shy-ink);color:#FFFFFF">
+  <section id="kostos" style="color:var(--text-strong)">
     <div style="max-width:1560px;margin:0 auto;padding:150px 40px 150px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:40px;align-items:end">
       <div style="grid-column:1 / span 6">
-        <h2 style="{{ h2inv }}">{{ t.costTitle }}</h2>
-        <p style="font-size:17.5px;line-height:1.7;color:rgba(255,255,255,.78);margin-top:36px;max-width:58ch">{{ t.costBody }}</p>
-        
+        <h2 style="{{ h2 }}">{{ t.costTitle }}</h2>
+        <p style="font-size:17.5px;line-height:1.7;color:var(--text-body);margin-top:36px;max-width:58ch">{{ t.costBody }}</p>
+        <div style="margin-top:40px"><a href="/kostos-anakainisis/" data-cursor="{{ t.costCursor }}" style="display:inline-flex;align-items:center;padding:16px 26px;border-radius:var(--r-sm);border:1px solid var(--text-strong);font-family:var(--font-narrow);font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;color:var(--text-strong);transition:background .3s ease,color .3s ease,border-color .3s ease" style-hover="background:var(--shy-berry);border-color:var(--shy-berry);color:var(--on-accent)">{{ t.costCta }}</a></div>
       </div>
       <div style="grid-column:8 / span 5;text-align:right">
-        <div style="font-family:var(--font-narrow);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.78)">{{ t.costFromLabel }}</div>
-        <div style="font-family:var(--font-display);font-weight:800;font-size:clamp(72px,10vw,300px);line-height:.9;letter-spacing:-.04em;color:var(--shy-neon);margin-top:10px;white-space:nowrap">700€</div>
+        <div style="font-family:var(--font-narrow);font-size:22px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-body)">{{ t.costFromLabel }}</div>
+        <div style="font-family:var(--font-display);font-weight:800;font-size:clamp(64px,5.4vw,150px);line-height:.9;letter-spacing:-.04em;color:var(--shy-berry);margin-top:10px;white-space:nowrap">700€</div>
       </div>
     </div>
   </section>
 
-  <section id="methodos" style="max-width:1560px;margin:0 auto;padding:170px 40px 0">
-    <h2 style="{{ h2 }}"><span style="display:block">{{ t.methodTitle1 }}</span><span style="display:block">{{ t.methodTitle2 }}</span></h2>
-    <div style="margin-top:64px;border-bottom:1px solid var(--border)">
+  <section id="methodos" style="max-width:1560px;margin:0 auto;padding:190px 40px 0">
+    <h2 style="font-family:var(--font-display);font-weight:900;font-size:clamp(34px,3.6vw,72px);line-height:.98;letter-spacing:-.04em;text-transform:uppercase;white-space:nowrap;color:var(--text-strong)">
+      <span style="display:block">{{ t.methodBig1 }}</span>
+      <span style="display:flex;align-items:center;gap:.16em"><span aria-hidden="true" style="position:relative;flex-shrink:0;width:1.5em;height:.8em;border-radius:.07em;overflow:hidden;background:var(--shy-ink)"><video src="/assets/how-we-work.mp4" poster="/assets/how-we-work.jpg" autoplay="" muted="" loop="" playsinline="" preload="auto" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block"></video></span><span>{{ t.methodBig2 }}</span></span>
+      <span style="display:block">{{ t.methodBig3 }}</span>
+      <span style="display:block">{{ t.methodBig4 }}</span>
+    </h2>
+    <div style="margin-top:100px">
       <sc-for list="{{ t.steps }}" as="st" hint-placeholder-count="5">
-        <div style="display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:baseline;padding:30px 0;border-top:1px solid var(--border)">
-          <div style="font-family:var(--font-display);font-weight:800;font-size:clamp(24px,2.3vw,38px);line-height:1.08;letter-spacing:-.02em;color:var(--text-strong)">{{ st.k }}</div>
-          <p style="font-size:17.5px;line-height:1.7;color:var(--text-body);max-width:52ch">{{ st.desc }}</p>
+        <div style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:40px;align-items:start;padding:0 0 clamp(90px,9vw,150px)">
+          <div style="grid-column:1 / span 3;padding-top:.5em;font-family:var(--font-narrow);font-size:22px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-body)">{{ st.tag }}</div>
+          <div style="grid-column:4 / span 8">
+            <h3 style="{{ h2 }}">{{ st.k }}</h3>
+            <p style="font-size:17.5px;line-height:1.7;color:var(--text-body);max-width:58ch;margin-top:36px">{{ st.desc }}</p>
+          </div>
         </div>
       </sc-for>
     </div>
-    <div style="margin-top:44px"><a href="#epikoinonia" data-cursor="{{ t.cursorHello }}" style="display:inline-flex;align-items:center;padding:16px 26px;border-radius:var(--r-sm);border:1px solid var(--text-strong);font-family:var(--font-narrow);font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;color:var(--text-strong);transition:background .3s ease,color .3s ease,border-color .3s ease" style-hover="background:var(--shy-berry);border-color:var(--shy-berry);color:var(--on-accent)">{{ t.methodCta }}</a></div>
+    <div style="margin-top:56px"><a href="/epikoinonia/" data-cursor="{{ t.cursorHello }}" style="display:inline-flex;align-items:center;padding:16px 26px;border-radius:var(--r-sm);border:1px solid var(--text-strong);font-family:var(--font-narrow);font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;color:var(--text-strong);transition:background .3s ease,color .3s ease,border-color .3s ease" style-hover="background:var(--shy-berry);border-color:var(--shy-berry);color:var(--on-accent)">{{ t.methodCta }}</a></div>
   </section>
 
   <section id="studio" style="max-width:1560px;margin:0 auto;padding:190px 40px 0;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:40px;align-items:end">
     <div style="grid-column:1 / span 4;aspect-ratio:4/5;border-radius:var(--r-md);overflow:hidden;background:var(--shy-ink)">
-      <img src="assets/portrait-dimitra.jpg" alt="{{ t.portraitAlt }}" style="width:100%;height:100%;object-fit:cover;display:block">
+      <img src="/assets/portrait-dimitra.jpg" alt="Η Δήμητρα, αρχιτέκτονας και ιδρύτρια της Shyfer Studio" style="width:100%;height:100%;object-fit:cover;display:block">
     </div>
     <div style="grid-column:6 / span 7">
       <h2 style="{{ h2 }}">{{ t.aboutTitle }}</h2>
       <p style="font-size:17.5px;line-height:1.7;color:var(--text-body);margin-top:36px;max-width:62ch">{{ t.aboutBody }}</p>
-      
+      <div style="margin-top:40px"><a href="/studio/" data-cursor="Studio" style="display:inline-flex;align-items:center;padding:16px 26px;border-radius:var(--r-sm);border:1px solid var(--text-strong);font-family:var(--font-narrow);font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;color:var(--text-strong);transition:background .3s ease,color .3s ease,border-color .3s ease" style-hover="background:var(--shy-berry);border-color:var(--shy-berry);color:var(--on-accent)">{{ t.aboutCta }}</a></div>
     </div>
   </section>
 
@@ -242,9 +272,9 @@
 
   <section id="epikoinonia" data-cursor="{{ t.cursorHello }}" data-cursor-tone="neon" style="border-top:1px solid var(--border)">
     <div style="max-width:1560px;margin:0 auto;padding:150px 40px 130px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:28px">
-      <h2 style="font-family:var(--font-display);font-weight:900;font-size:clamp(44px,5.6vw,180px);line-height:.97;letter-spacing:-.045em;text-transform:uppercase;color:var(--text-strong);text-wrap:balance">{{ t.finalTitle1 }}</h2>
+      <h2 style="font-family:var(--font-display);font-weight:900;font-size:clamp(34px,3.6vw,72px);line-height:.97;letter-spacing:-.045em;text-transform:uppercase;color:var(--text-strong);text-wrap:balance">{{ t.finalTitle1 }}</h2>
       <div style="width:220px;height:130px;border-radius:6px;overflow:hidden;transform:rotate(-2deg);background:var(--shy-ink)">
-        <image-slot id="nm-cta-gif" src="gifs/cta.gif" shape="rect" placeholder="GIF, τηλέφωνο που χτυπάει, 440×260"></image-slot>
+        <image-slot id="nm-cta-gif" shape="rect" placeholder="GIF, τηλέφωνο που χτυπάει, 440×260"></image-slot>
       </div>
       <p style="font-family:var(--font-serif);font-style:italic;font-size:19px;line-height:1.5;color:var(--text-body);max-width:46ch">{{ t.finalBody }}</p>
       <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:6px">
@@ -259,7 +289,11 @@
       <div style="display:flex;flex-direction:column;gap:38px">
         <p style="{{ hero.sub }}">{{ t.heroSub }}</p>
         <nav style="display:flex;flex-direction:column;gap:11px;font-family:var(--font-narrow);font-size:12.5px;letter-spacing:.18em;text-transform:uppercase">
-          <a href="#epikoinonia" data-cursor="{{ t.cursorHello }}" style="color:var(--shy-berry)">{{ t.footTalk }}</a>
+          <sc-for list="{{ t.nav }}" as="n" hint-placeholder-count="4">
+            <a href="{{ n.href }}" style="color:var(--text-strong)" style-hover="color:var(--shy-berry)">{{ n.label }}</a>
+          </sc-for>
+        </nav>
+        <nav style="display:flex;flex-direction:column;gap:11px;font-family:var(--font-narrow);font-size:12.5px;letter-spacing:.18em;text-transform:uppercase">
           <sc-for list="{{ t.contactMeta }}" as="m" hint-placeholder-count="2">
             <a href="{{ m.href }}" data-cursor="{{ m.cursor }}" style="color:var(--text-muted)" style-hover="color:var(--shy-berry)">{{ m.label }}</a>
           </sc-for>
@@ -268,11 +302,8 @@
       <div style="display:flex;flex-direction:column;align-items:flex-end;text-align:right;gap:30px;font-family:var(--font-narrow);font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;line-height:1.7;color:var(--text-strong)">
         <span style="max-width:44ch">{{ t.footLine1 }}</span>
         <span style="max-width:44ch">{{ t.footLine2 }}</span>
-        <nav style="display:flex;flex-direction:column;align-items:flex-end;gap:11px;line-height:normal">
-          <sc-for list="{{ t.nav }}" as="n" hint-placeholder-count="4">
-            <a href="{{ n.href }}" style="color:var(--text-strong)" style-hover="color:var(--shy-berry)">{{ n.label }}</a>
-          </sc-for>
-        </nav>
+        <a href="#epikoinonia" data-cursor="{{ t.cursorHello }}" style="color:var(--shy-berry)">{{ t.footTalk }}</a>
+        <a href="mailto:hello@shyfer.studio" data-cursor="{{ t.cursorMail }}" style="color:var(--text-strong)" style-hover="color:var(--shy-berry)">hello@shyfer.studio</a>
         <span style="color:var(--text-muted)">{{ t.footerTag }}</span>
       </div>
     </div>
@@ -294,11 +325,15 @@
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1440}}">
 class Component extends DCLogic {
-  state = { dark: false, menuOpen: false, clock: '', hoverSvc: null, hoverPrj: null, faqOpen: 0, lang: 'el' };
+  state = { dark: false, menuOpen: false, clock: '', hoverSvc: null, hoverPrj: null, faqOpen: 0 };
 
   componentDidMount() {
-    const lm = /[?&#]lang=(el|en|ru)\b/.exec(location.search + location.hash);
-    if (lm) { this.setState({ lang: lm[1] }); document.documentElement.lang = lm[1]; }
+    // Hero video: browsers only autoplay a muted video, so mute it in code and start it.
+    (this.root || document).querySelectorAll('video').forEach((hv) => {
+      hv.muted = true; hv.defaultMuted = true; hv.loop = true;
+      hv.addEventListener('ended', () => { hv.currentTime = 0; hv.play().catch(() => {}); });
+      const pr = hv.play(); if (pr && pr.catch) pr.catch(() => {});
+    });
     this.tick();
     this._clock = setInterval(() => this.tick(), 3000);
     this._dragIn = (e) => {
@@ -447,11 +482,10 @@ class Component extends DCLogic {
       { name: 'ΜΟΣΧΑ', tz: 'Europe/Moscow' },
       { name: 'ΝΕΑ ΥΟΡΚΗ', tz: 'America/New_York' },
     ];
-    const N = { en: ['ATHENS', 'HERAKLION', 'THESSALONIKI', 'MILAN', 'PARIS', 'LONDON', 'MOSCOW', 'NEW YORK'], ru: ['АФИНЫ', 'ИРАКЛИОН', 'САЛОНИКИ', 'МИЛАН', 'ПАРИЖ', 'ЛОНДОН', 'МОСКВА', 'НЬЮ-ЙОРК'] }[this.state.lang];
     const i = (this._ci = ((this._ci ?? -1) + 1) % cities.length);
     const c = cities[i];
     const s = new Date().toLocaleTimeString('el-GR', { timeZone: c.tz, hour: '2-digit', minute: '2-digit', hour12: false });
-    this.setState({ clock: `${N ? N[i] : c.name} ${s}` });
+    this.setState({ clock: `${c.name} ${s}` });
   }
 
   renderVals() {
@@ -478,22 +512,25 @@ class Component extends DCLogic {
       workTitle: caps('Έργα που μιλάνε από μόνα τους'),
       workCta: caps('Δες όλα τα έργα'), workCtaCursor: caps('Όλα τα έργα →'),
       projects: [
-        { slot: 'nm-prj-pagkrati', ph: 'Παγκράτι, ανακαίνιση διαμερίσματος, 1600×1100', tag: caps('Ολοκληρωμένο έργο'), title: caps('Ανακαίνιση διαμερίσματος · Παγκράτι') },
-        { slot: 'nm-prj-larisa', ph: 'Λάρισα, render διπλοκατοικίας, 1600×1100', tag: caps('Πρόταση · 2026'), title: caps('Διπλοκατοικία · Λάρισα') },
-        { slot: 'nm-prj-thessaloniki', ph: 'Θεσσαλονίκη, render εσωτερικής διακόσμησης, 1600×1100', tag: caps('Μελέτη · 2026'), title: caps('Εσωτερική διακόσμηση · Θεσσαλονίκη') },
-        { slot: 'nm-prj-korinthos', ph: 'Κόρινθος, render εσωτερικής διακόσμησης εξοχικής κατοικίας, 1600×1100', tag: caps('Μελέτη · 2026'), title: caps('Εσωτερική διακόσμηση εξοχικής κατοικίας · Κόρινθος') },
-        { slot: 'nm-prj-tripoli', ph: 'Τρίπολη Αρκαδίας, render παραθεριστικού συγκροτήματος, 1600×1100', tag: 'Concept & schematic design · 2026', title: caps('Παραθεριστικό συγκρότημα · Τρίπολη Αρκαδίας') },
-        { slot: 'nm-prj-elounda', ph: 'Elounda Hills, Κρήτη, render mini villas, 1600×1100', tag: 'Concept & schematic design · 2026', title: caps('Mini villas · Elounda Hills, Κρήτη') },
+        { slot: 'nm-prj-larisa', ph: 'Λάρισα, render διπλοκατοικίας, 1600×1100', tag: 'Concept & schematic design · 2026', title: caps('Διπλοκατοικία · Λάρισα'), name: "Διπλοκατοικία", meta: "Λάρισα · Concept & schematic design · 2026" },
+        { slot: 'nm-prj-thessaloniki', ph: 'Θεσσαλονίκη, render εσωτερικής διακόσμησης, 1600×1100', tag: 'Interior design · 2025', title: caps('Εσωτερική διακόσμηση · Θεσσαλονίκη'), name: "Εσωτερική διακόσμηση", meta: "Θεσσαλονίκη · Interior design · 2025" },
+        { slot: 'nm-prj-tripoli', ph: 'Τρίπολη Αρκαδίας, render παραθεριστικού συγκροτήματος, 1600×1100', tag: 'Concept & schematic design · 2025', title: caps('Παραθεριστικό συγκρότημα · Τρίπολη Αρκαδίας'), name: "Παραθεριστικό συγκρότημα", meta: "Τρίπολη Αρκαδίας · Concept & schematic design · 2025" },
+        { slot: 'nm-prj-elounda', ph: 'Elounda Hills, Κρήτη, render mini villas, 1600×1100', tag: 'Concept & schematic design · 2023', title: caps('Mini villas · Elounda Hills, Κρήτη'), name: "Mini villas", meta: "Elounda Hills, Κρήτη · Concept & schematic design · 2023" },
       ],
-      svcTitle: caps('Τι αναλαμβάνω'), svcHeading: caps('Υπηρεσίες'),
+      // Not shown yet: photos are not ready. Move a line back into the list above to show it again.
+      projectsLater: [
+        { slot: 'nm-prj-pagkrati', ph: 'Παγκράτι, ανακαίνιση διαμερίσματος, 1600×1100', tag: caps('Ολοκληρωμένο έργο'), title: caps('Ανακαίνιση διαμερίσματος · Παγκράτι') },
+        { slot: 'nm-prj-korinthos', ph: 'Κόρινθος, render εσωτερικής διακόσμησης εξοχικής κατοικίας, 1600×1100', tag: 'Interior design · 2026', title: caps('Εσωτερική διακόσμηση εξοχικής κατοικίας · Κόρινθος') },
+      ],
+      svcTitle: caps('Τι αναλαμβάνω'),
       svcAll: caps('Δες όλες'), svcAllCursor: caps('Όλες οι υπηρεσίες →'),
       services: [
-        { name: 'Ανακαίνιση Σπιτιού', sub: 'Ολική ή στοχευμένη', href: '#epikoinonia' },
-        { name: 'Νέες Κατασκευές', sub: 'Από λευκή σελίδα', href: '#epikoinonia' },
-        { name: 'Interior Design', sub: 'Moodboards & 3D', href: '#epikoinonia' },
-        { name: 'Ξενοδοχεία & Βραχυχρόνια Μίσθωση', sub: 'Ξενοδοχεία & Airbnb', href: '#epikoinonia' },
-        { name: 'Αρχιτεκτονικές Μελέτες & Άδειες', sub: 'Κατόψεις, όψεις, τομές', href: '#epikoinonia' },
-        { name: 'Επίβλεψη & Διαχείριση Έργου', sub: 'Ποιότητα & κοστολόγιο', href: '#epikoinonia' },
+        { name: 'Ανακαίνιση', sub: 'Ολική ή στοχευμένη', href: '/anakainisi-spitiou/' },
+        { name: 'Νέες Κατασκευές', sub: 'Από λευκή σελίδα', href: '/kataskevi-spitiou/' },
+        { name: 'Interior Design', sub: 'Moodboards & 3D', href: '/esoteriki-diakosmisi/' },
+        { name: 'Hospitality', sub: 'Ξενοδοχεία & Airbnb', href: '/anakainisi-xenodocheiou/' },
+        { name: 'Άδειες', sub: 'Κατόψεις, όψεις, τομές', href: '/meletes-adeies/' },
+        { name: 'Διαχείριση', sub: 'Ποιότητα & κοστολόγιο', href: '/epivlepsi-ergou/' },
       ],
       diffTitle1: caps('Οι κατασκευαστικές στέλνουν συνεργείο.'),
       diffTitle2: caps('Εγώ έρχομαι η ίδια.'),
@@ -505,17 +542,18 @@ class Component extends DCLogic {
       costFromLabel: caps('Ολική ανακαίνιση, από'),
       costUnitNote: caps('ανά τ.μ. · ενδεικτική τιμή, ανάλογα με την έκταση εργασιών και τα υλικά'),
       costCta: caps('Δες αναλυτικά πακέτα & κόστος'), costCursor: caps('Κόστος ανά τ.μ.'),
+      methodBig1: "Πώς δουλεύω", methodBig2: "σε 5 βήματα", methodBig3: "", methodBig4: "",
       methodTitle1: caps('Πώς δουλεύω: 5 βήματα,'),
       methodTitle2: caps('καθόλου αυτοσχεδιασμός'),
       steps: [
-        { k: caps('Ραντεβού & αποτύπωση'), desc: 'Έρχομαι στο χώρο, μετράω, ακούω τι θέλεις.' },
-        { k: caps('Moodboards & σχεδιασμός'), desc: 'Στιλ, υλικά, διάθεση χώρου, πριν αποφασίσεις κάτι οριστικό.' },
-        { k: caps('Κατόψεις / όψεις / τομές'), desc: 'Πλήρης αρχιτεκτονική μελέτη, όχι πρόχειρο σκίτσο.' },
-        { k: caps('Αναλυτικό χρονοδιάγραμμα'), desc: 'Βλέπεις φάσεις, προθεσμίες, ποιος κάνει τι και πότε.' },
-        { k: caps('Κατασκευή με live κοστολόγιο'), desc: 'Παρακολουθείς την πρόοδο και το budget σε πραγματικό χρόνο.' },
+        { tag: "Στον χώρο", k: caps('Ραντεβού & αποτύπωση'), desc: 'Έρχομαι στο χώρο, μετράω, ακούω τι θέλεις.' },
+        { tag: "Στο γραφείο", k: caps('Moodboards & σχεδιασμός'), desc: 'Στιλ, υλικά, διάθεση χώρου, πριν αποφασίσεις κάτι οριστικό.' },
+        { tag: "Στο χαρτί", k: caps('Κατόψεις / όψεις / τομές'), desc: 'Πλήρης αρχιτεκτονική μελέτη, όχι πρόχειρο σκίτσο.' },
+        { tag: "Στο ημερολόγιο", k: caps('Αναλυτικό χρονοδιάγραμμα'), desc: 'Βλέπεις φάσεις, προθεσμίες, ποιος κάνει τι και πότε.' },
+        { tag: "Στο εργοτάξιο", k: caps('Κατασκευή με live κοστολόγιο'), desc: 'Παρακολουθείς την πρόοδο και το budget σε πραγματικό χρόνο.' },
       ],
       methodCta: caps('Κλείσε ραντεβού αποτύπωσης'),
-      aboutTitle: caps('Πίσω από κάθε σχέδιο, μια αρχιτέκτονας, όχι ένα τηλεφωνικό κέντρο'),
+      aboutTitle: caps('Πίσω από κάθε σχέδιο, μια αρχιτέκτονας'),
       aboutBody: 'Είμαι αρχιτέκτονας μηχανικός ΕΜΠ, μέλος ΤΕΕ, με MBA. Σχεδιάζω σήμερα ένα luxury development και ένα παραθεριστικό συγκρότημα. Με την ίδια σοβαρότητα σχεδιάζω και το μπάνιο σου: ίδια αποτύπωση, ίδιο κοστολόγιο, ίδια επίβλεψη. Δεν ξέρω να δουλεύω αλλιώς.',
       aboutCta: caps('Γνώρισε το studio'),
       faqTitle: caps('Συχνές ερωτήσεις'), faqAnswerLabel: caps('Η απάντηση'),
@@ -525,9 +563,10 @@ class Component extends DCLogic {
       finalBody: 'Κλείσε ένα δωρεάν ραντεβού αποτύπωσης. Καμία δέσμευση, μόνο σαφήνεια πάνω στο τι χρειάζεται ο χώρος σου.',
       callCta: caps('Κάλεσε τώρα: 698 731 2988'),
       nav: [
-        { label: 'Υπηρεσίες', href: '#ypiresies' },
-        { label: 'Studio', href: '#studio' },
-        { label: 'Επικοινωνία', href: '#epikoinonia' },
+        { label: caps('Υπηρεσίες'), href: '#ypiresies' },
+        { label: caps('Έργα'), href: '#erga' },
+        { label: 'Studio', href: '/studio/' },
+        { label: caps('Επικοινωνία'), href: '#epikoinonia' },
       ],
       footerLede: 'Αρχιτεκτονικό γραφείο στην Αθήνα. Μεγάλο έργο, μικρή παρέμβαση ή απλώς μια ιδέα, μίλησέ μου.',
       contactMeta: [
@@ -543,141 +582,34 @@ class Component extends DCLogic {
       footSlogan: caps('Σχεδιασμένο μέχρι τον τελευταίο αρμό.'),
     };
 
-
-    // Languages: Greek is the base wording above; English and Russian replace it line for line.
-    const L = this.state.lang;
-    const TR = {
-      en: {
-        talk: 'Say hello!', cursorTalk: 'Let’s go ✳', cursorTheme: 'Switch the light', cursorCall: 'Give me a call', cursorWa: 'Send me a message', cursorHello: 'Say hello ✳',
-        homeCursor: 'Home', svcCursor: 'Find out more', soon: 'Full site coming soon', portraitAlt: 'Dimitra, architect and founder of Shyfer Studio',
-        h1line1: 'Home renovation.', h1line2: 'By an architect.', h1words: ['Home', 'renovation.', 'By an', 'architect.'],
-        heroSub: 'Shyfer Studio is not one more contractor with a crew. I am an architect. I design first and build second, with plans, 3D and a live cost sheet, so you know what you are paying for at any moment. From renovating an apartment to designing and building from scratch. Athens & wider Attica.',
-        manifesto: [
-          { a: 'It is not “just', b: '' },
-          { a: 'a renovation”.', b: '' },
-          { a: 'Every detail', b: 'matters.' },
-          { a: 'Your space.', b: 'My obsession.' },
-          { a: 'Your home.', b: 'My workshop.' },
-        ],
-        svcTitle: 'What I take on', svcHeading: 'Services',
-        services: [
-          { name: 'Home Renovation', sub: 'Full or targeted', href: '#epikoinonia' },
-          { name: 'New Builds', sub: 'From a blank page', href: '#epikoinonia' },
-          { name: 'Interior Design', sub: 'Moodboards & 3D', href: '#epikoinonia' },
-          { name: 'Hotels & Short-Term Rentals', sub: 'Hotels & Airbnb', href: '#epikoinonia' },
-          { name: 'Architectural Design & Permits', sub: 'Plans, elevations, sections', href: '#epikoinonia' },
-          { name: 'Supervision & Project Management', sub: 'Quality & cost control', href: '#epikoinonia' },
-        ],
-        diffTitle1: 'Contractors send a crew.', diffTitle2: 'I come myself.',
-        diffBody1: 'Most “renovations” in Athens start with a crew that sizes up the space by eye and quotes a price out loud. At Shyfer Studio the process starts with the design: plans, elevations, sections, moodboards, 3D, before a single tile is broken. The result: no surprises in the budget, no improvising on site.',
-        diffBody2: 'I don’t sell a “renovation package”. I design your space and then I build it, step by step, on a clear schedule that you follow from start to finish.',
-        diffCta: 'See how I work', methodCursor: 'My method',
-        costTitle: 'You know what you are paying for, at every stage of the project.',
-        costBody: 'The cost of a renovation should not be a mystery until the final bill. The itemised cost sheet is the main document we work with throughout the project. It is issued once we agree to work together and settle the design direction, and it is updated with every decision we make along the way. You always see where each euro goes.',
-        costFromLabel: 'Full renovation, from', costUnitNote: 'per m² · indicative price, depending on the scope of works and the materials',
-        methodTitle1: 'How I work: 5 steps,', methodTitle2: 'no improvising', methodTitle: 'How I work: 5 steps, no improvising',
-        steps: [
-          { k: 'Site visit & survey', desc: 'I come to the space, measure it and listen to what you want.' },
-          { k: 'Moodboards & design', desc: 'Style, materials, the mood of the space, before you commit to anything.' },
-          { k: 'Plans / elevations / sections', desc: 'A full architectural design, not a rough sketch.' },
-          { k: 'Detailed schedule', desc: 'You see the phases, the deadlines, who does what and when.' },
-          { k: 'Construction with a live cost sheet', desc: 'You follow progress and budget in real time.' },
-        ],
-        methodCta: 'Book a site visit',
-        aboutTitle: 'Behind every drawing, an architect, not a call centre',
-        aboutBody: 'I am an architect engineer, a graduate of NTUA and a member of the Technical Chamber of Greece, with an MBA. Today I am designing a luxury development and a holiday complex. I design your bathroom with the same seriousness: the same survey, the same cost sheet, the same supervision. I don’t know how to work any other way.',
-        faqTitle: 'Frequently asked questions', faqAnswerLabel: 'The answer',
-        finalTitle1: 'Let’s design your space', finalTitle: 'Let’s design your space right, from the first line',
-        finalBody: 'Book a free site visit. No commitment, only clarity about what your space needs.',
-        callCta: 'Call now: +30 698 731 2988', stickyCall: 'Call',
-        nav: [{ label: 'Services', href: '#ypiresies' }, { label: 'Studio', href: '#studio' }, { label: 'Contact', href: '#epikoinonia' }],
-        footLine1: 'Architecture studio based in Athens.', footLine2: 'A big project? A small intervention? Or just an idea?',
-        footTalk: 'Talk to me!', cursorMail: 'Write to me', footSlogan: 'Designed down to the last joint.',
-        faqList: [
-          { q: 'How much does a home renovation cost in Athens?', a: 'The cost depends on the floor area and the scope of works. As a guide, a full renovation starts from €700/m². The itemised cost sheet is issued once we agree to work together and settle the design direction, and it remains our main working document. It is updated with the decisions we make together along the way.' },
-          { q: 'Do you also take on new builds, not only renovations?', a: 'Yes. As an architecture studio I take on design and construction from scratch (a house, a maisonette or a commercial space), from the building permit to handover.' },
-          { q: 'How long does a full renovation take?', a: 'On average 2-4 months, depending on the scope. The detailed schedule I give you at the start shows every phase exactly.' },
-          { q: 'Can I commission only the design, without the construction?', a: 'Yes. Architectural design, interior design and permits are also offered as standalone services, if you run the construction with your own crew.' },
-          { q: 'Do you also renovate Airbnbs or hotels?', a: 'Yes. I coordinate one of the largest luxury developments in Greece and I am designing a holiday complex in Tripoli, Arcadia, and I take on Airbnb and hotel renovations to professional specifications.' },
-          { q: 'Do I need an architectural design or just a crew?', a: 'Every project, even a partial renovation, starts better with a design. That is how you avoid wrong measurements, cost overruns and “fixes” halfway through construction.' },
-          { q: 'Which areas do you work in?', a: 'Athens and wider Attica.' },
-        ],
-      },
-      ru: {
-        talk: 'Напишите мне!', cursorTalk: 'Поехали ✳', cursorTheme: 'Сменить свет', cursorCall: 'Позвоните мне', cursorWa: 'Напишите мне', cursorHello: 'Напишите мне ✳',
-        homeCursor: 'Главная', svcCursor: 'Подробнее', soon: 'Полная версия сайта скоро', portraitAlt: 'Димитра, архитектор и основательница Shyfer Studio',
-        h1line1: 'Ремонт под ключ.', h1line2: 'От архитектора.', h1words: ['Ремонт', 'под ключ.', 'От', 'архитектора.'],
-        heroSub: 'Shyfer Studio — не очередная строительная фирма с бригадами. Я архитектор. Сначала проектирую, потом строю: с планами, 3D и живой сметой, чтобы вы в любой момент знали, за что платите. От ремонта квартиры до проектирования и строительства с нуля. Афины и вся Аттика.',
-        manifesto: [
-          { a: 'Это не «просто', b: '' },
-          { a: 'ремонт».', b: '' },
-          { a: 'Каждая деталь', b: 'имеет значение.' },
-          { a: 'Ваше пространство.', b: 'Моя одержимость.' },
-          { a: 'Ваш дом.', b: 'Моя мастерская.' },
-        ],
-        svcTitle: 'Чем я занимаюсь', svcHeading: 'Услуги',
-        services: [
-          { name: 'Ремонт квартир и домов', sub: 'Полный или частичный', href: '#epikoinonia' },
-          { name: 'Новое строительство', sub: 'С чистого листа', href: '#epikoinonia' },
-          { name: 'Дизайн интерьера', sub: 'Мудборды и 3D', href: '#epikoinonia' },
-          { name: 'Отели и краткосрочная аренда', sub: 'Отели и Airbnb', href: '#epikoinonia' },
-          { name: 'Архитектурные проекты и разрешения', sub: 'Планы, фасады, разрезы', href: '#epikoinonia' },
-          { name: 'Надзор и управление проектом', sub: 'Качество и смета', href: '#epikoinonia' },
-        ],
-        diffTitle1: 'Строительные фирмы присылают бригаду.', diffTitle2: 'Я приезжаю сама.',
-        diffBody1: 'Большинство «ремонтов» в Афинах начинается с бригады, которая оценивает помещение на глаз и называет цену устно. В Shyfer Studio всё начинается с проекта: планы, фасады, разрезы, мудборды, 3D — до того, как будет снята первая плитка. Результат: никаких сюрпризов в бюджете, никакой импровизации на объекте.',
-        diffBody2: 'Я не продаю «пакет ремонта». Я проектирую ваше пространство, а затем строю его, шаг за шагом, по понятному графику, за которым вы следите от начала до конца.',
-        diffCta: 'Как я работаю', methodCursor: 'Мой метод',
-        costTitle: 'Вы знаете, за что платите, на каждом этапе проекта.',
-        costBody: 'Стоимость ремонта не должна оставаться загадкой до итогового счёта. Подробная смета — основной документ, с которым мы работаем на протяжении всего проекта. Она составляется после того, как мы договорились о сотрудничестве и утвердили стилистическое направление, и обновляется с каждым решением, которое мы принимаем вместе. Вы всегда видите, куда уходит каждый евро.',
-        costFromLabel: 'Полный ремонт, от', costUnitNote: 'за м² · ориентировочная цена, зависит от объёма работ и материалов',
-        methodTitle1: 'Как я работаю: 5 шагов,', methodTitle2: 'никакой импровизации', methodTitle: 'Как я работаю: 5 шагов, никакой импровизации',
-        steps: [
-          { k: 'Встреча и обмеры', desc: 'Приезжаю на объект, делаю обмеры, слушаю, чего вы хотите.' },
-          { k: 'Мудборды и концепция', desc: 'Стиль, материалы, настроение пространства — до того, как вы примете окончательное решение.' },
-          { k: 'Планы / фасады / разрезы', desc: 'Полноценный архитектурный проект, а не набросок.' },
-          { k: 'Подробный график', desc: 'Вы видите этапы, сроки, кто что делает и когда.' },
-          { k: 'Строительство с живой сметой', desc: 'Вы следите за ходом работ и бюджетом в реальном времени.' },
-        ],
-        methodCta: 'Записаться на обмеры',
-        aboutTitle: 'За каждым чертежом — архитектор, а не колл-центр',
-        aboutBody: 'Я архитектор-инженер, выпускница Афинского политехнического университета (ΕΜΠ), член Технической палаты Греции, с MBA. Сегодня я проектирую люксовый девелоперский проект и курортный комплекс. С той же серьёзностью я проектирую и вашу ванную: те же обмеры, та же смета, тот же надзор. По-другому я работать не умею.',
-        faqTitle: 'Частые вопросы', faqAnswerLabel: 'Ответ',
-        finalTitle1: 'Давайте спроектируем ваше пространство', finalTitle: 'Давайте спроектируем ваше пространство правильно, с первой линии',
-        finalBody: 'Запишитесь на бесплатную встречу с обмерами. Никаких обязательств, только ясность в том, что нужно вашему пространству.',
-        callCta: 'Позвонить: +30 698 731 2988', stickyCall: 'Позвонить',
-        nav: [{ label: 'Услуги', href: '#ypiresies' }, { label: 'Студия', href: '#studio' }, { label: 'Контакты', href: '#epikoinonia' }],
-        footLine1: 'Архитектурное бюро в Афинах.', footLine2: 'Большой проект? Небольшая переделка? Или просто идея?',
-        footTalk: 'Напишите мне!', cursorMail: 'Написать', footSlogan: 'Продумано до последнего шва.',
-        faqList: [
-          { q: 'Сколько стоит ремонт квартиры в Афинах?', a: 'Стоимость зависит от площади и объёма работ. Ориентировочно полный ремонт начинается от 700 €/м². Подробная смета составляется после того, как мы договорились о сотрудничестве и утвердили стилистическое направление, и остаётся нашим основным рабочим документом. Она обновляется по мере решений, которые мы принимаем вместе.' },
-          { q: 'Вы берётесь и за новое строительство, не только за ремонт?', a: 'Да. Как архитектурное бюро я берусь за проектирование и строительство с нуля (дом, мезонет или коммерческое помещение) — от разрешения на строительство до сдачи.' },
-          { q: 'Сколько длится полный ремонт?', a: 'В среднем 2–4 месяца, в зависимости от объёма. Подробный график, который вы получаете в самом начале, точно показывает каждый этап.' },
-          { q: 'Можно ли заказать только проект, без строительства?', a: 'Да. Архитектурный проект, дизайн интерьера и оформление разрешений доступны и как отдельные услуги, если строительные работы вы ведёте со своей бригадой.' },
-          { q: 'Вы делаете ремонт под Airbnb или для отелей?', a: 'Да. Я координирую один из крупнейших люксовых девелоперских проектов Греции и проектирую курортный комплекс в Триполи (Аркадия), а также берусь за ремонт объектов под Airbnb и отелей по профессиональным стандартам.' },
-          { q: 'Мне нужен архитектурный проект или достаточно бригады?', a: 'Любую работу, даже частичный ремонт, лучше начинать с проекта. Так вы избегаете ошибок в замерах, перерасхода и «переделок» посреди работ.' },
-          { q: 'В каких районах вы работаете?', a: 'Афины и вся Аттика.' },
-        ],
-      },
-    };
-    Object.assign(t, {
-      homeCursor: 'Αρχική', svcCursor: 'Δες περισσότερα', soon: 'Το πλήρες site έρχεται σύντομα', portraitAlt: 'Η Δήμητρα, αρχιτέκτονας και ιδρύτρια της Shyfer Studio',
-      h1words: ['Ανακαίνιση', 'σπιτιού.', 'Από', 'αρχιτέκτονα.'],
-    }, TR[L] || {});
-    if (t.contactMeta && t.cursorMail) t.contactMeta = t.contactMeta.map((m, i) => (i === 0 ? { ...m, cursor: t.cursorMail } : m));
-    const pickLang = (code) => () => { this.setState({ lang: code, langOpen: false }); document.documentElement.lang = code; };
-
     const hp = this.state.hoverPrj;
     t.projects = t.projects.map((p, i) => {
       const on = hp === i;
+      // Each project has its own colour. On hover the photo pulls in, the second shot appears and a caption opens below in that colour.
+      const tone = [
+        { bg: 'var(--shy-neon)', fg: 'var(--shy-charcoal)' },
+        { bg: '#C8386B', fg: '#FFFFFF' },
+        { bg: 'var(--shy-lilac)', fg: 'var(--shy-charcoal)' },
+        { bg: 'var(--shy-charcoal)', fg: '#FFFFFF' },
+      ][i % 4];
+      const ease = 'cubic-bezier(.16,1,.3,1)';
+      const frame = { position: 'absolute', inset: on ? '14px 14px 37% 14px' : '0px', borderRadius: on ? '4px' : '0px', overflow: 'hidden', transition: `inset .6s ${ease}, border-radius .6s ${ease}, opacity .5s ease` };
+      const mono = { fontFamily: 'var(--font-narrow)', lineHeight: 1.4, letterSpacing: '.14em', textTransform: 'uppercase' };
       return {
         ...p,
         slotB: p.slot + '-b',
         phB: p.ph.replace(',', ' (δεύτερη λήψη),'),
+        cta: "Δες το έργο",
         enter: () => this.setState({ hoverPrj: i }),
         leave: () => this.setState({ hoverPrj: null }),
-        frameA: { position: 'absolute', inset: 0, opacity: on ? 0 : 1, transform: on ? 'scale(1.04)' : 'scale(1)', transition: 'opacity .55s cubic-bezier(.16,1,.3,1), transform .8s cubic-bezier(.16,1,.3,1)' },
-        frameB: { position: 'absolute', inset: 0, opacity: on ? 1 : 0, transform: on ? 'scale(1)' : 'scale(1.04)', transition: 'opacity .55s cubic-bezier(.16,1,.3,1), transform .8s cubic-bezier(.16,1,.3,1)', pointerEvents: on ? 'auto' : 'none' },
+        wrap: { display: 'block', position: 'relative', aspectRatio: '16/11', borderRadius: 'var(--r-md)', overflow: 'hidden', background: tone.bg },
+        frameA: { ...frame, opacity: on ? 0 : 1 },
+        frameB: { ...frame, opacity: on ? 1 : 0, pointerEvents: on ? 'auto' : 'none' },
+        rest: { ...mono, fontSize: '12px', position: 'absolute', left: '20px', bottom: '16px', zIndex: 2, color: 'rgba(255,255,255,.85)', background: 'rgba(20,21,23,.4)', backdropFilter: 'blur(6px)', borderRadius: '2px', padding: '5px 10px', opacity: on ? 0 : 1, transition: 'opacity .25s ease' },
+        panel: { position: 'absolute', left: '28px', right: '28px', bottom: 0, height: '37%', zIndex: 3, display: 'flex', alignItems: 'flex-end', justifyContent: 'space-between', gap: '28px', paddingBottom: '26px', color: tone.fg, opacity: on ? 1 : 0, transform: on ? 'translateY(0)' : 'translateY(10px)', transition: `opacity .35s ease .12s, transform .6s ${ease} .08s`, pointerEvents: 'none' },
+        metaS: { ...mono, fontSize: '13px', opacity: .85, position: 'absolute', left: 0, right: 0, top: '22px', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' },
+        nameS: { fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'clamp(30px,3vw,54px)', lineHeight: .98, letterSpacing: '-.035em', textWrap: 'balance' },
+        ctaS: { ...mono, fontSize: '14px', fontWeight: 700, flexShrink: 0, whiteSpace: 'nowrap', paddingBottom: '5px', borderBottom: '2px solid currentColor', marginBottom: '6px' },
       };
     });
 
@@ -688,11 +620,11 @@ class Component extends DCLogic {
         ...x,
         i,
         name: caps(x.name),
-        cursor: t.svcCursor,
+        cursor: caps('Δες περισσότερα →'),
         enter: () => this.setState({ hoverSvc: i }),
         leave: () => this.setState({ hoverSvc: null }),
         row: { position: 'relative', zIndex: 2, display: 'block', textAlign: 'center', padding: '2px 0', color: 'inherit' },
-        name_: { fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'clamp(30px,3.4vw,96px)', lineHeight: .97, letterSpacing: '-.03em', textTransform: 'uppercase', color: on ? (d ? 'var(--shy-cream)' : 'var(--shy-charcoal)') : (d ? 'rgba(255,255,255,.16)' : 'rgba(30,32,35,.15)'), transition: 'color .3s ease' },
+        name_: { fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'clamp(30px,3.4vw,72px)', lineHeight: .97, letterSpacing: '-.03em', textTransform: 'uppercase', color: (hs == null || on) ? (d ? 'var(--shy-cream)' : 'var(--shy-charcoal)') : (d ? 'rgba(255,255,255,.45)' : 'rgba(30,32,35,.45)'), transition: 'color .3s ease' },
         sub_: { position: 'absolute', right: '0', top: '50%', transform: 'translateY(-50%)', fontFamily: 'var(--font-narrow)', fontSize: '11px', letterSpacing: '.18em', textTransform: 'uppercase', color: d ? 'var(--shy-ash)' : 'rgba(30,32,35,.55)', whiteSpace: 'nowrap', opacity: on ? 1 : 0, transition: 'opacity .25s ease' },
         pvSlot: 'nm-svc-pv-' + (i + 1),
         pvPh: `${caps(x.name)}, φωτο ή GIF, 760×520`,
@@ -700,7 +632,7 @@ class Component extends DCLogic {
       };
     });
 
-    const FAQ = (TR[L] && TR[L].faqList) || [
+    const FAQ = [
       { q: 'Πόσο κοστίζει μια ανακαίνιση σπιτιού στην Αθήνα;', a: 'Το κόστος εξαρτάται από τα τετραγωνικά και την έκταση των εργασιών. Ενδεικτικά, μια ολική ανακαίνιση ξεκινά από 700€/τ.μ. Το αναλυτικό κοστολόγιο εκδίδεται μετά την έγκριση συνεργασίας και την οριστικοποίηση της αισθητικής κατεύθυνσης, και παραμένει το βασικό έγγραφο εργασίας μας. Ενημερώνεται ανάλογα με τις αποφάσεις που παίρνουμε μαζί στην πορεία.' },
       { q: 'Αναλαμβάνεις και νέες κατασκευές, όχι μόνο ανακαινίσεις;', a: 'Ναι. Ως αρχιτεκτονικό γραφείο αναλαμβάνω μελέτη και κατασκευή από το μηδέν (κατοικία, μεζονέτα ή επαγγελματικό χώρο), από την έκδοση άδειας μέχρι την παράδοση.' },
       { q: 'Πόσο διαρκεί μια ολική ανακαίνιση;', a: 'Κατά μέσο όρο 2-4 μήνες, ανάλογα με την έκταση. Το αναλυτικό χρονοδιάγραμμα που σου δίνω από την αρχή δείχνει ακριβώς κάθε φάση.' },
@@ -738,11 +670,10 @@ class Component extends DCLogic {
       h2inv: { fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'clamp(34px,3.6vw,72px)', lineHeight: 1.04, letterSpacing: '-.025em', textTransform: 'none', textWrap: 'balance', color: '#FFFFFF' },
       clock: this.state.clock,
       themeLabel: d ? 'Dark mode' : 'Light mode',
-      lang: L,
-      langs: [['ΕΛ', 'el', 'Ελληνικά'], ['EN', 'en', 'English'], ['RU', 'ru', 'Русский']].map(([code, lang, cursor]) => ({
-        code, lang, cursor, pick: pickLang(lang),
-        stripStyle: { background: 'none', border: 'none', padding: '9px 6px', fontFamily: 'var(--font-narrow)', fontSize: '10.5px', letterSpacing: '.16em', textTransform: 'uppercase', color: lang === L ? 'var(--text-strong)' : 'var(--text-muted)', textDecoration: lang === L ? 'underline' : 'none', textUnderlineOffset: '4px' },
-        menuStyle: { background: 'none', border: 'none', fontFamily: 'inherit', letterSpacing: 'inherit', textTransform: 'inherit', fontSize: '15px', color: lang === L ? 'var(--text-strong)' : 'var(--text-muted)', textDecoration: lang === L ? 'underline' : 'none', textUnderlineOffset: '6px' },
+      langs: [['ΕΛ', 'el', '/', 'Ελληνικα'], ['EN', 'en', '/en.html', 'English']].map(([code, lang, href, cursor]) => ({
+        code, lang, href, cursor,
+        stripStyle: { color: lang === 'el' ? 'var(--text-strong)' : 'var(--text-muted)', textDecoration: lang === 'el' ? 'underline' : 'none', textUnderlineOffset: '4px' },
+        menuStyle: { fontSize: '15px', color: lang === 'el' ? 'var(--text-strong)' : 'var(--text-muted)', textDecoration: lang === 'el' ? 'underline' : 'none', textUnderlineOffset: '6px' },
       })),
       toggleTheme: () => this.setState((s) => ({ dark: !s.dark })),
       pg: { root: { background: d ? 'var(--shy-charcoal)' : 'var(--shy-cream)', color: d ? 'var(--shy-cream)' : 'var(--shy-charcoal)', minHeight: '100vh', transition: 'background .6s ease, color .6s ease', ...vars } },
@@ -767,7 +698,7 @@ class Component extends DCLogic {
         h1i: { display: 'block' },
         sub: { fontFamily: 'var(--font-serif)', fontStyle: 'italic', fontSize: '18px', lineHeight: 1.5, color: 'var(--text-body)', maxWidth: '44ch' },
       },
-      svcSection: { position: 'relative', background: d ? 'var(--shy-ink)' : 'var(--shy-paper)', color: d ? 'var(--shy-cream)' : 'var(--shy-charcoal)', transition: 'background .6s ease, color .6s ease' },
+      svcSection: { position: 'relative', background: 'transparent', color: d ? 'var(--shy-cream)' : 'var(--shy-charcoal)', transition: 'background .6s ease, color .6s ease' },
       svcHeadStyle: { fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: '22px', letterSpacing: '-.015em', textTransform: 'none', color: d ? 'var(--shy-cream)' : 'var(--shy-charcoal)' },
       svcAllStyle: { fontFamily: 'var(--font-narrow)', fontSize: '12px', letterSpacing: '.18em', textTransform: 'uppercase', color: d ? 'var(--shy-ash)' : 'rgba(30,32,35,.55)' },
       svcListStyle: { marginTop: '70px', display: 'flex', flexDirection: 'column' },
@@ -784,7 +715,7 @@ class Component extends DCLogic {
           return {
             ...n,
             chipId: 'nm-menu-gif-' + i,
-            chipSrc: ['gifs/rookie.gif', 'gifs/jim.gif', 'gifs/greatjob.gif', 'gifs/mayans.gif', ''][i] || '',
+            chipSrc: ['/gifs/rookie.gif', '/gifs/jim.gif', '/gifs/greatjob.gif', '/gifs/mayans.gif', ''][i] || '',
             go: () => this.setState({ menuOpen: false, menuHover: null }),
             enter: () => this.setState({ menuHover: n.label }),
             leave: () => this.setState({ menuHover: null }),
